@@ -21,7 +21,7 @@
 <body>
 <header>
   <h1>PayPayポイント運用 コース別チャート一覧</h1>
-  <p>各コースの元になる資産のチャートです。数字はPayPayアプリの表示と少し違うことがありますが、上がっているか・下がっているかの向きは同じです。各カードに表示の遅れ（タイムラグ）も書いてあります。</p>
+  <p>各コースの元になる資産のチャートです。数字はPayPayアプリの表示と少し違うことがありますが、上がっているか・下がっているかの向きは同じです。各カードに表示の遅れ（タイムラグ）と、前日と比べた上昇・下降の向きも書いてあります。</p>
 </header>
 
 <div class="grid">
@@ -30,6 +30,7 @@
     <h2>ビットコインコース</h2>
     <p class="under">ビットコイン／円（bitFlyer）</p>
     <p class="lag">タイムラグ：ほぼリアルタイム</p>
+    <p class="dir" data-symbol="BITFLYER:BTCJPY">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["BITFLYER:BTCJPY|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -41,6 +42,7 @@
     <h2>イーサリアムコース</h2>
     <p class="under">イーサリアム／円（bitFlyer）</p>
     <p class="lag">タイムラグ：ほぼリアルタイム</p>
+    <p class="dir" data-symbol="BITFLYER:ETHJPY">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["BITFLYER:ETHJPY|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -52,6 +54,7 @@
     <h2>逆ビットコインコース</h2>
     <p class="under">ビットコイン／円（bitFlyer）</p>
     <p class="lag">タイムラグ：ほぼリアルタイム</p>
+    <p class="dir" data-symbol="BITFLYER:BTCJPY" data-inverse="1">向きを確認中…</p>
     <p class="note">※ このコースは、チャートと逆に動きます（ビットコインが下がると上がります）</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
@@ -64,6 +67,7 @@
     <h2>逆イーサリアムコース</h2>
     <p class="under">イーサリアム／円（bitFlyer）</p>
     <p class="lag">タイムラグ：ほぼリアルタイム</p>
+    <p class="dir" data-symbol="BITFLYER:ETHJPY" data-inverse="1">向きを確認中…</p>
     <p class="note">※ このコースは、チャートと逆に動きます（イーサリアムが下がると上がります）</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
@@ -76,6 +80,7 @@
     <h2>金（ゴールド）コース</h2>
     <p class="under">金（スポット価格／米ドル建て）</p>
     <p class="lag">タイムラグ：ほぼリアルタイム</p>
+    <p class="dir" data-symbol="TVC:GOLD">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["TVC:GOLD|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -87,6 +92,7 @@
     <h2>テクノロジーコース</h2>
     <p class="under">QQQ（ナスダック100／アメリカ上場の原銘柄）</p>
     <p class="lag">タイムラグ：約15分遅れ</p>
+    <p class="dir" data-symbol="NASDAQ:QQQ">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["NASDAQ:QQQ|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -98,6 +104,7 @@
     <h2>スタンダードコース</h2>
     <p class="under">SPY（S&amp;P500 ETF／アメリカ上場の原銘柄）</p>
     <p class="lag">タイムラグ：約15分遅れ</p>
+    <p class="dir" data-symbol="AMEX:SPY">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["AMEX:SPY|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -109,6 +116,7 @@
     <h2>アメリカ超長期国債チャレンジコース</h2>
     <p class="under">TMF（米国長期国債ブル3倍）</p>
     <p class="lag">タイムラグ：約15分遅れ</p>
+    <p class="dir" data-symbol="AMEX:TMF">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["AMEX:TMF|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -120,6 +128,7 @@
     <h2>テクノロジーチャレンジコース</h2>
     <p class="under">TQQQ（QQQブル3倍）</p>
     <p class="lag">タイムラグ：約15分遅れ</p>
+    <p class="dir" data-symbol="NASDAQ:TQQQ">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["NASDAQ:TQQQ|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -131,6 +140,7 @@
     <h2>チャレンジコース</h2>
     <p class="under">SPXL（S&amp;P500ブル3倍）</p>
     <p class="lag">タイムラグ：約15分遅れ</p>
+    <p class="dir" data-symbol="AMEX:SPXL">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["AMEX:SPXL|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -142,6 +152,7 @@
     <h2>テクノロジー逆チャレンジコース</h2>
     <p class="under">SQQQ（QQQベア3倍）</p>
     <p class="lag">タイムラグ：約15分遅れ</p>
+    <p class="dir" data-symbol="NASDAQ:SQQQ">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["NASDAQ:SQQQ|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -153,6 +164,7 @@
     <h2>逆チャレンジコース</h2>
     <p class="under">SPXS（S&amp;P500ベア3倍）</p>
     <p class="lag">タイムラグ：約15分遅れ</p>
+    <p class="dir" data-symbol="AMEX:SPXS">向きを確認中…</p>
     <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
     <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
     {"symbols": [["AMEX:SPXS|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
@@ -163,5 +175,25 @@
 </div>
 
 <footer>チャート提供: TradingView ／ 暗号資産と金はほぼリアルタイム、アメリカの価格は15分遅延の場合があります。</footer>
+
+<script>
+document.querySelectorAll('.dir').forEach(function(el){
+  var sym = el.getAttribute('data-symbol');
+  var inv = el.getAttribute('data-inverse') === '1';
+  fetch('https://scanner.tradingview.com/symbol?symbol=' + encodeURIComponent(sym) + '&fields=close,change')
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      var ch = (d && typeof d.change === 'number') ? d.change : null;
+      if (ch === null) { el.style.display = 'none'; return; }
+      var course = inv ? -ch : ch;
+      var pct = inv ? '' : '（前日比 ' + (ch >= 0 ? '+' : '') + ch.toFixed(2) + '%）';
+      var head = inv ? 'コースは ' : '';
+      if (course > 0) { el.textContent = head + '▲ 上昇しています' + pct; el.classList.add('up'); }
+      else if (course < 0) { el.textContent = head + '▼ 下降しています' + pct; el.classList.add('down'); }
+      else { el.textContent = head + '→ 横ばいです' + pct; el.classList.add('flat'); }
+    })
+    .catch(function(){ el.style.display = 'none'; });
+});
+</script>
 </body>
 </html>
