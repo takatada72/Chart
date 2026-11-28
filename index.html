@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayPayポイント運用 コース別チャート一覧</title>
+<style>
+  body { font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; margin: 0; background: #f5f6f8; color: #222; }
+  header { background: #0033cc; color: #fff; padding: 16px 20px; }
+  header h1 { margin: 0; font-size: 20px; }
+  header p { margin: 6px 0 0; font-size: 13px; opacity: 0.9; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; padding: 16px; max-width: 1200px; margin: 0 auto; }
+  .card { background: #fff; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.12); padding: 12px 14px 14px; }
+  .card h2 { margin: 2px 0 2px; font-size: 17px; }
+  .card .under { margin: 0 0 4px; font-size: 13px; color: #555; }
+  .card .note { margin: 0 0 6px; font-size: 12px; color: #c0392b; }
+  .card .full { display: inline-block; margin-top: 8px; font-size: 13px; color: #0033cc; }
+  footer { text-align: center; font-size: 12px; color: #777; padding: 8px 16px 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>PayPayポイント運用 コース別チャート一覧</h1>
+  <p>各コースの元になる資産のチャートです。チャートはTradingViewの表示で、実際のコースの値動きとは少し差があります。</p>
+</header>
+
+<div class="grid">
+
+  <div class="card">
+    <h2>ビットコインコース</h2>
+    <p class="under">ビットコイン／円（bitFlyer）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["BITFLYER:BTCJPY|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://www.tradingview.com/chart/?symbol=BITFLYER%3ABTCJPY" target="_blank" rel="noopener">大きなチャートで見る</a>
+  </div>
+
+  <div class="card">
+    <h2>イーサリアムコース</h2>
+    <p class="under">イーサリアム／円（bitFlyer）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["BITFLYER:ETHJPY|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://www.tradingview.com/chart/?symbol=BITFLYER%3AETHJPY" target="_blank" rel="noopener">大きなチャートで見る</a>
+  </div>
+
+  <div class="card">
+    <h2>逆ビットコインコース</h2>
+    <p class="under">ビットコイン／円（bitFlyer）</p>
+    <p class="note">※ このコースは、チャートと逆に動きます（ビットコインが下がると上がります）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["BITFLYER:BTCJPY|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://www.tradingview.com/chart/?symbol=BITFLYER%3ABTCJPY" target="_blank" rel="noopener">大きなチャートで見る</a>
+  </div>
+
+  <div class="card">
+    <h2>逆イーサリアムコース</h2>
+    <p class="under">イーサリアム／円（bitFlyer）</p>
+    <p class="note">※ このコースは、チャートと逆に動きます（イーサリアムが下がると上がります）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["BITFLYER:ETHJPY|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://www.tradingview.com/chart/?symbol=BITFLYER%3AETHJPY" target="_blank" rel="noopener">大きなチャートで見る</a>
+  </div>
+
+  <div class="card">
+    <h2>金（ゴールド）コース</h2>
+    <p class="under">SPDRゴールド・シェア（東証 1326）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["TSE:1326|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://finance.yahoo.co.jp/quote/1326.T?term=1d" target="_blank" rel="noopener">大きなチャートで見る（Yahoo!ファイナンス）</a>
+  </div>
+
+  <div class="card">
+    <h2>テクノロジーコース</h2>
+    <p class="under">インベスコQQQトラスト（東証 587A／ナスダック100）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["TSE:587A|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://finance.yahoo.co.jp/quote/587A.T" target="_blank" rel="noopener">大きなチャートで見る（Yahoo!ファイナンス）</a>
+  </div>
+
+  <div class="card">
+    <h2>スタンダードコース</h2>
+    <p class="under">SPDR S&amp;P500 ETF（東証 1557）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["TSE:1557|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://finance.yahoo.co.jp/quote/1557.T" target="_blank" rel="noopener">大きなチャートで見る（Yahoo!ファイナンス）</a>
+  </div>
+
+  <div class="card">
+    <h2>アメリカ超長期国債チャレンジコース</h2>
+    <p class="under">TMF（米国長期国債ブル3倍）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["AMEX:TMF|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://us.kabutan.jp/stocks/TMF" target="_blank" rel="noopener">大きなチャートで見る（株探）</a>
+  </div>
+
+  <div class="card">
+    <h2>テクノロジーチャレンジコース</h2>
+    <p class="under">TQQQ（QQQブル3倍）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["NASDAQ:TQQQ|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://us.kabutan.jp/stocks/TQQQ" target="_blank" rel="noopener">大きなチャートで見る（株探）</a>
+  </div>
+
+  <div class="card">
+    <h2>チャレンジコース</h2>
+    <p class="under">SPXL（S&amp;P500ブル3倍）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["AMEX:SPXL|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://us.kabutan.jp/stocks/SPXL/chart" target="_blank" rel="noopener">大きなチャートで見る（株探）</a>
+  </div>
+
+  <div class="card">
+    <h2>テクノロジー逆チャレンジコース</h2>
+    <p class="under">SQQQ（QQQベア3倍）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["NASDAQ:SQQQ|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://us.kabutan.jp/stocks/SQQQ" target="_blank" rel="noopener">大きなチャートで見る（株探）</a>
+  </div>
+
+  <div class="card">
+    <h2>逆チャレンジコース</h2>
+    <p class="under">SPXS（S&amp;P500ベア3倍）</p>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js" async>
+    {"symbols": [["AMEX:SPXS|1D"]], "chartOnly": false, "width": "100%", "height": 320, "locale": "ja", "colorTheme": "light", "autosize": false, "showVolume": false, "hideDateRanges": false, "scalePosition": "right", "scaleMode": "Normal", "fontFamily": "-apple-system, BlinkMacSystemFont, Trebuchet MS, Roboto, Ubuntu, sans-serif", "fontSize": "10", "noTimeScale": false, "valuesTracking": "1", "changeMode": "price-and-percent", "chartType": "area", "lineWidth": 2, "dateRanges": ["1d|1", "1w|60", "1m|1D", "3m|1D", "12m|1D", "all|1M"]}
+    </script>
+    <a class="full" href="https://us.kabutan.jp/stocks/SPXS" target="_blank" rel="noopener">大きなチャートで見る（株探）</a>
+  </div>
+
+</div>
+
+<footer>チャート提供: TradingView ／ 東証の価格は20分遅延、アメリカの価格は15分遅延の場合があります。</footer>
+</body>
+</html>
